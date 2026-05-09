@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Open Graph image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070c"/>
+      <stop offset="0.55" stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#111a33"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d97b"/>
+      <stop offset="0.45" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#b4881d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.16">
+    <path d="M0 120h1200" stroke="#fff" stroke-width="1"/>
+    <path d="M0 180h1200" stroke="#fff" stroke-width="1"/>
+    <path d="M0 240h1200" stroke="#fff" stroke-width="1"/>
+  </g>
+  <path d="M120 420c260-200 520 200 960-40" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.55"/>
+  <text x="120" y="250" font-family="Playfair Display, Georgia, serif" font-size="68" font-weight="800" fill="#ffffff">
+    Muhammad Anza Ali
+  </text>
+  <text x="120" y="320" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="url(#gold)">
+    LLB (Hons), University of London
+  </text>
+  <text x="120" y="370" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="500" fill="rgba(255,255,255,0.76)">
+    Aspiring Advocate · Legal Researcher · Corporate &amp; Family Law Enthusiast
+  </text>
+  <text x="120" y="430" font-family="Inter, Arial, sans-serif" font-size="22" fill="rgba(255,255,255,0.70)">
+    Rawalpindi / Islamabad, Pakistan
+  </text>
+</svg>
